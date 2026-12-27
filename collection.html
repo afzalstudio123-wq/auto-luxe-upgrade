@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>All Collections | Auto Luxe Lucknow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header-root"></div>
+  <main id="collection">
+    <div class="explore-bar">
+      <div class="container explore-inner">
+        <span class="explore-label">Category</span>
+        <button type="button" class="explore-chip" data-c="All">All</button>
+        <button type="button" class="explore-chip" data-c="Bestsellers">Top Picks</button>
+        <button type="button" class="explore-chip" data-c="SUV">SUVs</button>
+        <button type="button" class="explore-chip" data-c="Sedan">Sedans</button>
+        <button type="button" class="explore-chip" data-c="Sports & Coupe">Sports &amp; Coupe</button>
+        <button type="button" class="explore-chip" data-c="MPV">MPV</button>
+      </div>
+    </div>
+    <div class="container collection-section">
+      <div class="collection-head">
+        <div>
+          <h1 class="collection-title" id="col-title">All Collections</h1>
+          <p class="collection-sub" id="col-sub">Explore our curated luxury collection in Lucknow</p>
+        </div>
+        <select id="col-sort" class="sort-select" aria-label="Sort vehicles">
+          <option value="recommended">Sort: Recommended</option>
+          <option value="newest">Sort: Year (Newest)</option>
+          <option value="name">Sort: Name (A–Z)</option>
+        </select>
+      </div>
+      <div class="vehicle-grid" id="col-grid"></div>
+    </div>
+  </main>
+  <div id="site-footer-root"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const D = window.AUTOLUXE_DATA;
+      window.renderChrome("collection");
+      window.renderFooter();
+
+      const params = new URLSearchParams(window.location.search);
+      const state = {
+        category: params.get("filter") === "bestsellers" ? "Bestsellers" : (params.get("category") || "All"),
+        brand: params.get("brand") || "All",
+        q: params.get("q") || "",
+        sort: "recommended"
+      };
+
+      window.onGlobalCategory = (c) => { state.category = c; state.brand = "All"; render(); };
+      window.onGlobalSearch = (q) => { state.q = q; render(); };
+
+      function render() {
+        let list = D.vehicles.slice();
+        if (state.category === "Bestsellers") list = list.filter(v => v.isBestseller);
+        else if (state.category !== "All") list = list.filter(v => v.category === state.category);
+        if (state.brand !== "All") list = list.filter(v => v.brand === state.brand);
+        if (state.q.trim()) {
+          const q = state.q.toLowerCase();
+          list = list.filter(v => v.name.toLowerCase().includes(q) || v.brand.toLowerCase().includes(q));
+        }
+        if (state.sort === "newest") list.sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+        else if (state.sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+
+        document.querySelectorAll(".explore-chip[data-c]").forEach(b => b.classList.toggle("active", b.dataset.c === state.category));
+        document.getElementById("col-title").textContent =
+          state.brand !== "All" ? `${state.brand} Collection` : state.category === "All" ? "All Collections" : state.category;
+        document.getElementById("col-sub").textContent = `Showing ${list.length} curated vehicles in Lucknow`;
+        document.getElementById("col-grid").innerHTML = list.length ? list.map(window.createVehicleCard).join("") : "<p>No vehicles found.</p>";
+      }
+
+      document.querySelectorAll(".explore-chip[data-c]").forEach(btn => {
+        btn.addEventListener("click", () => { state.category = btn.dataset.c; state.brand = "All"; render(); });
+      });
+      document.getElementById("col-sort").addEventListener("change", (e) => { state.sort = e.target.value; render(); });
+      render();
+    })();
+  </script>
+</body>
+</html>

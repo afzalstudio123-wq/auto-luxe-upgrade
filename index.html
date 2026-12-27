@@ -1,0 +1,323 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Auto Luxe | Pre-Owned Luxury Cars Showroom in Lucknow</title>
+  <meta name="description" content="Explore curated pre-owned luxury cars at Auto Luxe Lucknow — Mercedes-Benz, BMW, Audi, Jaguar, Land Rover, Ford Mustang & Toyota Fortuner.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main>
+    <!-- Hero Showcase -->
+    <section class="hero-section" aria-label="Auto Luxe Showroom Showcase">
+      <div id="hero-slides-wrap"></div>
+      <div class="hero-content">
+        <span class="hero-eyebrow" id="hero-eyebrow">LUCKNOW'S PREMIER LUXURY SHOWROOM</span>
+        <h1 class="hero-title" id="hero-title">AUTO LUXE</h1>
+        <div class="hero-divider"></div>
+        <p class="hero-subtitle" id="hero-subtitle">Curated Pre-Owned Luxury Cars, Inspected &amp; Delivered with White-Glove Care</p>
+        <div class="hero-ctas">
+          <a href="#collection" class="btn-gold" id="hero-cta">EXPLORE COLLECTION</a>
+          <a href="sell-car.html" class="btn-ghost">SELL YOUR CAR</a>
+        </div>
+      </div>
+      <button type="button" class="hero-arrow hero-prev" id="hero-prev" aria-label="Previous slide">‹</button>
+      <button type="button" class="hero-arrow hero-next" id="hero-next" aria-label="Next slide">›</button>
+      <div class="hero-dots" id="hero-dots"></div>
+    </section>
+
+    <!-- Explore By Dark Bar + Collection Grid -->
+    <section id="collection">
+      <div class="explore-bar">
+        <div class="container explore-inner">
+          <span class="explore-label">Explore By</span>
+          <button type="button" class="explore-chip" data-drop="brand">Brand ▾</button>
+          <button type="button" class="explore-chip" data-drop="category">Category ▾</button>
+          <button type="button" class="explore-chip" data-drop="fuel">Fuel ▾</button>
+          <button type="button" class="explore-chip" data-drop="year">Year ▾</button>
+          <button type="button" class="explore-chip" id="reset-filters-btn" style="display:none;margin-left:auto;border:1px solid rgba(255,255,255,0.2)">Reset ↺</button>
+        </div>
+        <div class="explore-dropdown-panel" id="explore-dropdown-panel">
+          <div class="container dropdown-options" id="dropdown-options"></div>
+        </div>
+      </div>
+
+      <div class="container collection-section">
+        <div class="collection-head">
+          <div>
+            <h2 class="collection-title" id="collection-title">All Collections</h2>
+            <p class="collection-sub" id="collection-count">Explore our curated luxury collection in Lucknow</p>
+          </div>
+          <div class="collection-controls">
+            <button type="button" class="filter-btn" id="open-filter-drawer">Filter</button>
+            <select id="sort-select" class="sort-select" aria-label="Sort vehicles">
+              <option value="recommended">Sort: Recommended</option>
+              <option value="newest">Sort: Year (Newest)</option>
+              <option value="name">Sort: Name (A–Z)</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="vehicle-grid" id="vehicle-grid"></div>
+      </div>
+    </section>
+
+    <!-- Dark Luxury Services Band -->
+    <section class="services-band">
+      <div class="container">
+        <p style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin:0">The Auto Luxe Standard</p>
+        <h2 style="font-size:28px;font-weight:700;margin:8px 0 0">Curated Buying &amp; Selling Experience</h2>
+        <div class="services-grid">
+          <div class="service-card">
+            <div>
+              <h3 style="font-size:20px;margin:0 0 10px">Inspected Luxury Stock</h3>
+              <p style="font-size:14px;color:rgba(255,255,255,0.7);margin:0">Every Mercedes-Benz, BMW, Audi, Jaguar, and Land Rover is thoroughly verified before entering our Lucknow showroom.</p>
+            </div>
+            <a href="collection.html" style="margin-top:20px;font-size:12px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold)">Browse Stock →</a>
+          </div>
+          <div class="service-card">
+            <div>
+              <h3 style="font-size:20px;margin:0 0 10px">Sell Your Car</h3>
+              <p style="font-size:14px;color:rgba(255,255,255,0.7);margin:0">Looking to upgrade? Get a fast, transparent valuation for your luxury or premium vehicle directly from Auto Luxe.</p>
+            </div>
+            <a href="sell-car.html" style="margin-top:20px;font-size:12px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold)">Get Valuation →</a>
+          </div>
+          <div class="service-card">
+            <div>
+              <h3 style="font-size:20px;margin:0 0 10px">White-Glove Delivery</h3>
+              <p style="font-size:14px;color:rgba(255,255,255,0.7);margin:0">Signature showroom unveilings, custom detailing, and seamless documentation support in Lucknow and beyond.</p>
+            </div>
+            <a href="about.html" style="margin-top:20px;font-size:12px;font-weight:700;letter-spacing:0.15em;text-transform:uppercase;color:var(--gold)">Our Story →</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Reviews -->
+    <section class="reviews-band">
+      <div class="container">
+        <div style="text-align:center;max-width:600px;margin:0 auto">
+          <p style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold-dark);margin:0">Client Stories</p>
+          <h2 style="font-size:28px;font-weight:700;margin:8px 0 0">What Our Customers Say</h2>
+        </div>
+        <div class="reviews-grid" id="reviews-grid"></div>
+      </div>
+    </section>
+
+    <!-- Lucknow Showroom Banner -->
+    <section class="showroom-band">
+      <div class="container">
+        <div class="showroom-box">
+          <div>
+            <span class="hero-eyebrow" style="margin-bottom:10px">Visit Our Showroom</span>
+            <h2 style="font-family:'Raleway',sans-serif;font-size:32px;font-weight:300;margin:0 0 14px">Auto Luxe — Lucknow</h2>
+            <p style="font-size:15px;color:rgba(255,255,255,0.78);margin:0 0 14px;line-height:1.6">
+              Experience our handpicked collection in person at Faizabad Road, Chinhat. Speak directly with <strong style="color:#fff">Mohammad Alam</strong> and our concierge team for private viewings, test drives, and instant valuations.
+            </p>
+            <p style="font-size:13px;color:rgba(255,255,255,0.7);margin:0 0 22px">633/216, Shop No. 7, Faizabad Road, Near Awadh Ply Factory, Chinhat, Lucknow - 226028</p>
+            <div class="drawer-pills">
+              <a href="tel:+917985216556" class="pill-btn pill-white">Call +91 7985216556</a>
+              <a href="https://wa.me/917985216556" target="_blank" rel="noopener noreferrer" class="pill-btn pill-green">WhatsApp Concierge</a>
+              <a href="https://maps.google.com/maps?q=26.876095,81.029300" target="_blank" rel="noopener noreferrer" class="pill-btn pill-outline">Get Directions</a>
+            </div>
+          </div>
+          <div>
+            <img src="public/sites/autoluxe/images/09-autoluxelko.jpg" alt="Auto Luxe Lucknow Contact Card - Mohammad Alam" style="width:100%;border-radius:16px;border:1px solid rgba(255,255,255,0.15)">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Left Filter Drawer -->
+  <div class="drawer-backdrop" id="filter-backdrop"></div>
+  <aside class="filter-drawer" id="filter-drawer" aria-label="Filter Vehicles">
+    <div style="display:flex;justify-content:space-between;align-items:center;padding-bottom:14px;border-bottom:1px solid rgba(0,0,0,0.1)">
+      <h3 style="margin:0;font-size:18px">Filter Vehicles</h3>
+      <button type="button" id="close-filter-drawer" style="background:none;border:none;font-size:22px;cursor:pointer" aria-label="Close filters">×</button>
+    </div>
+    <div id="filter-drawer-body" style="margin-top:20px"></div>
+  </aside>
+
+  <div id="site-footer-root"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    (function () {
+      const D = window.AUTOLUXE_DATA;
+      window.renderChrome("home");
+      window.renderFooter();
+
+      // Hero Slider
+      const slidesWrap = document.getElementById("hero-slides-wrap");
+      const dotsWrap = document.getElementById("hero-dots");
+      let heroIdx = 0;
+
+      slidesWrap.innerHTML = D.heroSlides.map((s, i) => `
+        <div class="hero-slide ${i === 0 ? "active" : ""}">
+          <img src="${s.image}" alt="${s.title}">
+          <div class="hero-overlay"></div>
+        </div>
+      `).join("");
+
+      dotsWrap.innerHTML = D.heroSlides.map((_, i) => `
+        <button type="button" class="hero-dot ${i === 0 ? "active" : ""}" data-idx="${i}" aria-label="Slide ${i + 1}"></button>
+      `).join("");
+
+      function showSlide(i) {
+        heroIdx = (i + D.heroSlides.length) % D.heroSlides.length;
+        const s = D.heroSlides[heroIdx];
+        document.querySelectorAll(".hero-slide").forEach((el, idx) => el.classList.toggle("active", idx === heroIdx));
+        document.querySelectorAll(".hero-dot").forEach((el, idx) => el.classList.toggle("active", idx === heroIdx));
+        document.getElementById("hero-eyebrow").textContent = s.eyebrow;
+        document.getElementById("hero-title").textContent = s.title;
+        document.getElementById("hero-subtitle").textContent = s.subtitle;
+        const cta = document.getElementById("hero-cta");
+        cta.textContent = s.ctaLabel;
+        cta.href = s.ctaHref;
+      }
+
+      document.getElementById("hero-prev").addEventListener("click", () => showSlide(heroIdx - 1));
+      document.getElementById("hero-next").addEventListener("click", () => showSlide(heroIdx + 1));
+      dotsWrap.addEventListener("click", (e) => {
+        if (e.target.dataset.idx !== undefined) showSlide(Number(e.target.dataset.idx));
+      });
+      setInterval(() => showSlide(heroIdx + 1), 6000);
+
+      // Filtering & Rendering
+      const state = { category: "All", brand: "All", fuel: "All", year: "All", q: "", sort: "recommended" };
+      window.onGlobalCategory = (cat) => { state.category = cat; renderGrid(); };
+      window.onGlobalSearch = (q) => { state.q = q; renderGrid(); };
+
+      function renderGrid() {
+        let list = D.vehicles.slice();
+        if (state.category === "Bestsellers") list = list.filter(v => v.isBestseller);
+        else if (state.category !== "All") list = list.filter(v => v.category === state.category);
+        if (state.brand !== "All") list = list.filter(v => v.brand === state.brand);
+        if (state.fuel !== "All") list = list.filter(v => v.fuel === state.fuel);
+        if (state.year !== "All") list = list.filter(v => v.year === state.year);
+        if (state.q.trim()) {
+          const q = state.q.toLowerCase();
+          list = list.filter(v => v.name.toLowerCase().includes(q) || v.brand.toLowerCase().includes(q) || v.category.toLowerCase().includes(q));
+        }
+        if (state.sort === "newest") list.sort((a, b) => (parseInt(b.year) || 0) - (parseInt(a.year) || 0));
+        else if (state.sort === "name") list.sort((a, b) => a.name.localeCompare(b.name));
+
+        document.getElementById("collection-title").textContent =
+          state.category === "All" ? "All Collections" : state.category === "Bestsellers" ? "Top Picks & Bestsellers" : state.category + " Collection";
+        document.getElementById("collection-count").textContent =
+          `Explore our curated luxury collection in Lucknow (${list.length} ${list.length === 1 ? "vehicle" : "vehicles"})`;
+
+        const hasFilter = state.category !== "All" || state.brand !== "All" || state.fuel !== "All" || state.year !== "All" || state.q.trim() !== "";
+        document.getElementById("reset-filters-btn").style.display = hasFilter ? "inline-flex" : "none";
+
+        const grid = document.getElementById("vehicle-grid");
+        if (list.length === 0) {
+          grid.innerHTML = `<div style="grid-column:1/-1;background:#fff;padding:48px;border-radius:18px;text-align:center"><h3>No vehicles match your filters</h3><button type="button" onclick="window.resetAllFilters()" class="filter-btn" style="margin-top:12px">Reset All Filters</button></div>`;
+        } else {
+          grid.innerHTML = list.map(window.createVehicleCard).join("");
+        }
+      }
+
+      window.resetAllFilters = function () {
+        state.category = "All"; state.brand = "All"; state.fuel = "All"; state.year = "All"; state.q = "";
+        document.querySelectorAll(".header-tab").forEach(b => b.classList.toggle("active", b.dataset.cat === "All"));
+        renderGrid();
+      };
+
+      document.getElementById("reset-filters-btn").addEventListener("click", window.resetAllFilters);
+      document.getElementById("sort-select").addEventListener("change", (e) => { state.sort = e.target.value; renderGrid(); });
+
+      // Explore By Dropdowns
+      let activeDrop = null;
+      const dropPanel = document.getElementById("explore-dropdown-panel");
+      const dropOpts = document.getElementById("dropdown-options");
+
+      document.querySelectorAll(".explore-chip[data-drop]").forEach((btn) => {
+        btn.addEventListener("click", () => {
+          const key = btn.dataset.drop;
+          if (activeDrop === key) {
+            activeDrop = null;
+            dropPanel.classList.remove("open");
+            return;
+          }
+          activeDrop = key;
+          const options =
+            key === "brand" ? ["All", ...D.brands] :
+            key === "category" ? ["All", "Bestsellers", ...D.bodyStyles] :
+            key === "fuel" ? ["All", "Petrol", "Diesel", "Verified"] :
+            ["All", "2025", "2023", "2022+", "2020", "2019", "2017", "Verified"];
+
+          dropOpts.innerHTML = options.map(o => `
+            <button type="button" class="opt-pill ${state[key] === o ? "active" : ""}" data-val="${o}">${o}</button>
+          `).join("");
+          dropPanel.classList.add("open");
+
+          dropOpts.querySelectorAll(".opt-pill").forEach((pill) => {
+            pill.addEventListener("click", () => {
+              state[key] = pill.dataset.val;
+              dropPanel.classList.remove("open");
+              activeDrop = null;
+              renderGrid();
+            });
+          });
+        });
+      });
+
+      // Left Filter Drawer
+      const fDrawer = document.getElementById("filter-drawer");
+      const fBackdrop = document.getElementById("filter-backdrop");
+      function setFilterDrawer(open) {
+        fDrawer.classList.toggle("open", open);
+        fBackdrop.classList.toggle("open", open);
+      }
+      document.getElementById("open-filter-drawer").addEventListener("click", () => {
+        document.getElementById("filter-drawer-body").innerHTML = `
+          <div style="margin-bottom:20px">
+            <p style="font-size:11px;font-weight:700;text-transform:uppercase;color:#666;margin-bottom:8px">Body Style</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              ${["All", "Bestsellers", ...D.bodyStyles].map(c => `<button type="button" class="opt-pill" style="background:${state.category===c?'#000':'#eee'};color:${state.category===c?'#fff':'#222'}" data-fc="${c}">${c}</button>`).join("")}
+            </div>
+          </div>
+          <div style="margin-bottom:20px">
+            <p style="font-size:11px;font-weight:700;text-transform:uppercase;color:#666;margin-bottom:8px">Brand</p>
+            <div style="display:flex;flex-wrap:wrap;gap:6px">
+              ${["All", ...D.brands].map(b => `<button type="button" class="opt-pill" style="background:${state.brand===b?'#000':'#eee'};color:${state.brand===b?'#fff':'#222'}" data-fb="${b}">${b}</button>`).join("")}
+            </div>
+          </div>
+        `;
+        document.querySelectorAll("[data-fc]").forEach(el => el.addEventListener("click", () => { state.category = el.dataset.fc; renderGrid(); setFilterDrawer(false); }));
+        document.querySelectorAll("[data-fb]").forEach(el => el.addEventListener("click", () => { state.brand = el.dataset.fb; renderGrid(); setFilterDrawer(false); }));
+        setFilterDrawer(true);
+      });
+      document.getElementById("close-filter-drawer").addEventListener("click", () => setFilterDrawer(false));
+      fBackdrop.addEventListener("click", () => setFilterDrawer(false));
+
+      // Reviews
+      document.getElementById("reviews-grid").innerHTML = D.reviews.map(r => `
+        <div class="review-card">
+          <div style="display:flex;align-items:center;gap:12px;margin-bottom:12px">
+            <div style="width:42px;height:42px;border-radius:50%;background:#000;color:var(--gold);display:flex;align-items:center;justify-content:center;font-weight:700">${r.initial}</div>
+            <div>
+              <div style="font-weight:700;font-size:14px">${r.name}</div>
+              <div style="font-size:12px;color:#666">${r.role}</div>
+            </div>
+          </div>
+          <div style="color:var(--gold);font-size:13px;margin-bottom:6px">★★★★★</div>
+          <div style="font-size:12px;font-weight:700;color:var(--gold-dark);margin-bottom:8px">On: ${r.service}</div>
+          <p style="font-size:13px;color:#444;margin:0;line-height:1.6">“${r.quote}”</p>
+        </div>
+      `).join("");
+
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>

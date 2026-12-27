@@ -1,0 +1,62 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Sell Your Luxury Car | Auto Luxe Lucknow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header-root"></div>
+  <main>
+    <section style="background:#000;color:#fff;padding:56px 0;border-bottom:1px solid rgba(255,255,255,0.1)">
+      <div class="container">
+        <p style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin:0">Auto Luxe Acquisition Desk</p>
+        <h1 style="font-family:'Raleway',sans-serif;font-size:40px;font-weight:300;margin:10px 0 0">Sell Your Luxury Car</h1>
+        <p style="max-width:620px;font-size:15px;color:rgba(255,255,255,0.75);margin:12px 0 0">Upgrade or sell your pre-owned luxury vehicle with instant evaluation, transparent paperwork, and direct settlement at Auto Luxe Lucknow.</p>
+      </div>
+    </section>
+
+    <section class="container" style="padding-top:44px;padding-bottom:64px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px">
+        <div style="background:#fff;border-radius:18px;padding:28px;border:1px solid rgba(0,0,0,0.06)">
+          <h2 style="margin:0 0 6px;font-size:20px">Request an Instant Valuation</h2>
+          <p style="margin:0 0 20px;font-size:13px;color:#666">Share your vehicle details and our Lucknow evaluation specialist will contact you.</p>
+          <form id="sell-form" style="display:grid;gap:12px">
+            <input type="text" required placeholder="Your Full Name" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <input type="tel" required placeholder="Phone / WhatsApp Number" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <input type="text" required placeholder="Brand & Model (e.g. BMW 520d)" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <input type="text" required placeholder="Registration Year (e.g. 2020)" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <input type="text" placeholder="Kilometers Driven" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <button type="submit" style="background:#000;color:#fff;padding:14px;border-radius:10px;border:none;font-weight:700;cursor:pointer">Submit Valuation Request</button>
+            <p id="sell-ok" style="display:none;color:#0e9f6e;font-size:13px;font-weight:700;margin:4px 0 0">✓ Valuation request submitted! Our team will reach out shortly.</p>
+          </form>
+        </div>
+
+        <div style="background:#000;color:#fff;border-radius:18px;padding:28px">
+          <h3 style="margin:0 0 16px;font-size:19px">Why Sell to Auto Luxe?</h3>
+          <p style="font-size:14px;color:rgba(255,255,255,0.78);line-height:1.6">• Fast inspection at our Faizabad Road showroom or your doorstep in Lucknow.<br>• Complete RC transfer &amp; NOC handling.<br>• Seamless trade-in toward any vehicle in our collection.</p>
+          <div class="drawer-pills" style="margin-top:22px">
+            <a href="tel:+917985216556" class="pill-btn pill-white">+91 7985216556</a>
+            <a href="https://wa.me/917985216556" target="_blank" rel="noopener noreferrer" class="pill-btn pill-green">WhatsApp Photos</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-root"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    window.renderChrome("sell");
+    window.renderFooter();
+    document.getElementById("sell-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("sell-ok").style.display = "block";
+    });
+  </script>
+</body>
+</html>

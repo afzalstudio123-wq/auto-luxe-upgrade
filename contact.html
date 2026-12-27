@@ -1,0 +1,57 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contact &amp; Showroom Visit | Auto Luxe Lucknow</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Raleway:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div id="site-header-root"></div>
+  <main>
+    <section style="background:#000;color:#fff;padding:56px 0;border-bottom:1px solid rgba(255,255,255,0.1)">
+      <div class="container">
+        <p style="font-size:11px;font-weight:700;letter-spacing:0.24em;text-transform:uppercase;color:var(--gold);margin:0">Auto Luxe Lucknow</p>
+        <h1 style="font-family:'Raleway',sans-serif;font-size:40px;font-weight:300;margin:10px 0 0">Contact &amp; Showroom Visit</h1>
+      </div>
+    </section>
+    <section class="container" style="padding-top:44px;padding-bottom:64px">
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:28px">
+        <div style="background:#fff;border-radius:18px;padding:28px;border:1px solid rgba(0,0,0,0.06)">
+          <h2 style="margin:0 0 14px;font-size:20px">Showroom Details</h2>
+          <p style="font-size:14px;color:#444;line-height:1.6"><strong>Address:</strong><br>633/216, Shop No. 7, Faizabad Road, Near Awadh Ply Factory, Chinhat, Lucknow - 226028</p>
+          <p style="font-size:14px;color:#444"><strong>Phone:</strong> <a href="tel:+917985216556">+91 7985216556</a> · +91 7233888896</p>
+          <div class="drawer-pills" style="margin-top:18px">
+            <a href="https://maps.google.com/maps?q=26.876095,81.029300" target="_blank" rel="noopener noreferrer" class="btn-gold">Get Directions</a>
+            <a href="https://wa.me/917985216556" target="_blank" rel="noopener noreferrer" class="pill-btn pill-green" style="padding:12px 20px">WhatsApp Us</a>
+          </div>
+        </div>
+        <div style="background:#fff;border-radius:18px;padding:28px;border:1px solid rgba(0,0,0,0.06)">
+          <h2 style="margin:0 0 14px;font-size:20px">Book an Appointment</h2>
+          <form id="contact-form" style="display:grid;gap:12px">
+            <input type="text" required placeholder="Your Full Name" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <input type="tel" required placeholder="Phone / WhatsApp Number" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)">
+            <textarea rows="4" required placeholder="Which vehicle or service are you interested in?" style="padding:12px 14px;border-radius:10px;border:1px solid rgba(0,0,0,0.16)"></textarea>
+            <button type="submit" style="background:#000;color:#fff;padding:14px;border-radius:10px;border:none;font-weight:700;cursor:pointer">Confirm Visit Request</button>
+            <p id="contact-ok" style="display:none;color:#0e9f6e;font-size:13px;font-weight:700;margin:4px 0 0">✓ Appointment request sent! Our team will confirm shortly.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer-root"></div>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    window.renderChrome("contact");
+    window.renderFooter();
+    document.getElementById("contact-form").addEventListener("submit", (e) => {
+      e.preventDefault();
+      document.getElementById("contact-ok").style.display = "block";
+    });
+  </script>
+</body>
+</html>

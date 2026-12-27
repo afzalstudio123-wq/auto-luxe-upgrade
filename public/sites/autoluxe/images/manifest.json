@@ -1,0 +1,186 @@
+[
+  {
+    "idx": 1,
+    "alt": "",
+    "filename": "01-logo.jpg",
+    "bytes": 507644,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1764533555.png"
+  },
+  {
+    "idx": 2,
+    "alt": "Auto Luxe",
+    "filename": "02-hero-1.png",
+    "bytes": 1759431,
+    "ct": "image/png",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/ios-ChattyBao-img-1787051826.png"
+  },
+  {
+    "idx": 3,
+    "alt": "Auto Luxe",
+    "filename": "03-hero-2.jpg",
+    "bytes": 7220650,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/ios-ChattyBao-img-1787051789.jpg"
+  },
+  {
+    "idx": 4,
+    "alt": "Auto Luxe",
+    "filename": "04-hero-3.webp",
+    "bytes": 74460,
+    "ct": "image/webp",
+    "src": "https://cb-whatsapp-marketing.s3.amazonaws.com/merchant-shop-images/merch_rect_psxsq9q1.webp"
+  },
+  {
+    "idx": 5,
+    "alt": "Auto Luxe",
+    "filename": "05-hero-4.webp",
+    "bytes": 71232,
+    "ct": "image/webp",
+    "src": "https://cb-whatsapp-marketing.s3.amazonaws.com/merchant-shop-images/merch_rect_0w1b5fzz.webp"
+  },
+  {
+    "idx": 6,
+    "alt": "2025 Fortuner 4x2 Manual",
+    "filename": "06-2025-fortuner-4x2-manual.jpg",
+    "bytes": 509153,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786613253.jpg"
+  },
+  {
+    "idx": 7,
+    "alt": "Audi a4 technology \n2017",
+    "filename": "07-audi-a4-technology-2017.jpg",
+    "bytes": 525181,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786610334.jpg"
+  },
+  {
+    "idx": 8,
+    "alt": "Audi Q3",
+    "filename": "08-audi-q3.jpg",
+    "bytes": 137640,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-1779692954.jpg"
+  },
+  {
+    "idx": 9,
+    "alt": "AutoluxeLKO",
+    "filename": "09-autoluxelko.jpg",
+    "bytes": 157654,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1779694261.jpg"
+  },
+  {
+    "idx": 10,
+    "alt": "Bmw 320gt \n2019",
+    "filename": "10-bmw-320gt-2019.jpg",
+    "bytes": 1156331,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786613497.jpg"
+  },
+  {
+    "idx": 11,
+    "alt": "Bmw 320gt 2017",
+    "filename": "11-bmw-320gt-2017.jpg",
+    "bytes": 457514,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786613686.jpg"
+  },
+  {
+    "idx": 12,
+    "alt": "Bmw 520d luxury line",
+    "filename": "12-bmw-520d-luxury-line.jpg",
+    "bytes": 470910,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786612427.jpg"
+  },
+  {
+    "idx": 13,
+    "alt": "Ford Endeavour 2020",
+    "filename": "13-ford-endeavour-2020.jpg",
+    "bytes": 362459,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786611369.jpg"
+  },
+  {
+    "idx": 14,
+    "alt": "Ford Mustang 2019",
+    "filename": "14-ford-mustang-2019.jpg",
+    "bytes": 122812,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-1779692862.jpg"
+  },
+  {
+    "idx": 15,
+    "alt": "Hyundai Alcazar 2023",
+    "filename": "15-hyundai-alcazar-2023.jpg",
+    "bytes": 155904,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-1779692539.jpg"
+  },
+  {
+    "idx": 16,
+    "alt": "Jaguar xe 2019\nKm.42000",
+    "filename": "16-jaguar-xe-2019-km-42000.jpg",
+    "bytes": 681201,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786610485.jpg"
+  },
+  {
+    "idx": 17,
+    "alt": "KiA",
+    "filename": "17-kia.jpg",
+    "bytes": 530108,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1776083081.jpg"
+  },
+  {
+    "idx": 18,
+    "alt": "Land Rover discovery s\n20",
+    "filename": "18-land-rover-discovery-s-20.jpg",
+    "bytes": 527643,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786610916.jpg"
+  },
+  {
+    "idx": 19,
+    "alt": "Mahindra Xuv 700 Ax7L\n202",
+    "filename": "19-mahindra-xuv-700-ax7l-202.jpg",
+    "bytes": 146816,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android__1786613006818_9d9925e1.jpg"
+  },
+  {
+    "idx": 20,
+    "alt": "Mercedes-Benz GLC220d",
+    "filename": "20-mercedes-benz-glc220d.jpg",
+    "bytes": 417165,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1776494663.jpg"
+  },
+  {
+    "idx": 21,
+    "alt": "Skoda slavia style 1.0",
+    "filename": "21-skoda-slavia-style-1-0.jpg",
+    "bytes": 172965,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/ios__1780715558125_0415bf64.jpg"
+  },
+  {
+    "idx": 22,
+    "alt": "Toyota fortuner",
+    "filename": "22-toyota-fortuner.jpg",
+    "bytes": 485654,
+    "ct": "image/jpeg",
+    "src": "https://menucards.s3.ap-south-1.amazonaws.com/user_delivery_confirmation/android-ChattyBao-img-M7M4QljpxgfbuSfBzFK3Wi-1786612834.jpg"
+  },
+  {
+    "idx": 23,
+    "alt": "Audi A4",
+    "filename": "23-audi-a4.jpg",
+    "bytes": 152280,
+    "ct": "image/jpeg",
+    "src": "https://cdn.chattybao.com/user_delivery_confirmation/android__1786610235651_6c650376.jpg"
+  }
+]
